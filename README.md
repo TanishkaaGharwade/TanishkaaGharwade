@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:db2777&height=200&section=header&text=TANISHKA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20ML%20ENTHUSIAST%20%E2%80%A2%20BUILDER&descSize=16&descAlignY=60" alt="banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:db2777&height=200&section=header&text=TANISHKAA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20ML%20ENTHUSIAST%20%E2%80%A2%20BUILDER&descSize=16&descAlignY=60" alt="banner"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=DB2777&center=true&vCenter=true&width=600&lines=Building+Things+That+Actually+Work+%E2%9A%A1" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=DB2777&center=true&vCenter=true&width=600&lines=Making+tech+that+makes+a+difference+%F0%9F%92%A1" alt="Typing SVG"/>
 </p>
 
-## Hi there, I'm Tanishka 👋
+## Hi there, I'm Tanishkaa 👋
 
 - 💻 Computer Engineering student at SPIT Mumbai, passionate about **Full-Stack Development & AI/ML**
 - 🚀 Currently building and learning **Web Apps, ML Systems, and AI Integrations**
@@ -45,8 +45,6 @@
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=4F46E5&center=true&vCenter=true&width=500&lines=while(alive)+%7B+learn()%3B+build()%3B+ship()%3B+%7D" alt="footer"/>
-</p>
+<p align="center"><b>🤝 Open to internships, collaborations & interesting problems</b></p>
 
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:db2777,100:4f46e5&height=100&section=footer" width="100%"/>
