@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:db2777&height=200&section=header&text=TANISHKAA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20ML%20ENTHUSIAST%20%E2%80%A2%20BUILDER&descSize=16&descAlignY=60" alt="banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,100:db2777&height=200&section=header&text=TANISHKAA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20ML%20ENTHUSIAST%20%E2%80%A2%20BUILDER&descSize=16&descAlignY=60&animation=fadeIn" alt="banner"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=DB2777&center=true&vCenter=true&width=600&lines=Making+tech+that+makes+a+difference+%F0%9F%92%A1" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Making+tech+that+makes+a+difference+%F0%9F%92%A1" alt="Typing SVG"/>
 </p>
 
 ## Hi there, I'm Tanishkaa 👋
