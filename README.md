@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e53935,20:fb8c00,40:fdd835,60:43a047,80:1e88e5,100:8e24aa&height=200&section=header&text=TANISHKAA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20AI%20BUILDER%20%E2%80%A2%20LIFELONG%20LEARNER&descSize=16&descAlignY=60&animation=fadeIn" alt="banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1744,20:ff9100,40:ffea00,60:00e676,80:2979ff,100:d500f9&height=200&section=header&text=TANISHKAA&fontSize=60&fontColor=111111&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20AI%20BUILDER%20%E2%80%A2%20LIFELONG%20LEARNER&descSize=16&descAlignY=60&animation=fadeIn" alt="banner"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FB8C00&center=true&vCenter=true&width=600&lines=Making+tech+that+makes+a+difference+%F0%9F%92%A1" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF9100&center=true&vCenter=true&width=600&lines=Making+tech+that+makes+a+difference+%F0%9F%92%A1" alt="Typing SVG"/>
 </p>
 
 ## Hi there, I'm Tanishkaa 👋
@@ -47,4 +47,4 @@
 
 <p align="center"><b>🤝 Open to internships, collaborations & interesting problems</b></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8e24aa,20:1e88e5,40:43a047,60:fdd835,80:fb8c00,100:e53935&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d500f9,20:2979ff,40:00e676,60:ffea00,80:ff9100,100:ff1744&height=100&section=footer" width="100%"/>
